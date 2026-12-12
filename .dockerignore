@@ -1,0 +1,8 @@
+venv
+.venv_aws
+__pycache__
+*.pyc
+data
+reports
+.git
+.env

@@ -1,0 +1,24 @@
+{
+  "model": "KMeans",
+  "n_clusters": 5,
+  "silhouette_score": 0.3725,
+  "davies_bouldin_score": 1.0045,
+  "calinski_harabasz_score": 1404.07,
+  "pca_components": 4,
+  "features": [
+    "age",
+    "annual_income_k",
+    "spending_score",
+    "recency_days",
+    "purchase_frequency",
+    "membership_years"
+  ],
+  "segment_names": {
+    "0": "Affluent Low-Engagement",
+    "1": "Young High-Spenders",
+    "2": "At-Risk/Disengaged",
+    "3": "Mid-Value Active",
+    "4": "Mid-Value Active"
+  },
+  "training_names": 2000
+}
